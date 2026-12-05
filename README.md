@@ -1,4 +1,4 @@
-# Nom du projet
+# Projet
 Ce bot permet a l'utilisateur de faire une conversation en ligne de commande.
 
 ## Fonctionnalités
@@ -6,7 +6,13 @@ Ce bot permet a l'utilisateur de faire une conversation en ligne de commande.
 - Mémoire de la conversation
 
 ## Installation
-(commandes : clone, venv, activation, pip install groq python-dotenv)
+```bash
+git clone <lien de ton dépôt>
+cd chatbot-cli
+python -m venv venv
+venv\Scripts\activate
+pip install groq python-dotenv
+```
 
 ## Configuration
 (créer .env a la racine du dossier, avec GROQ_API_KEY=ta_cle_ici)
