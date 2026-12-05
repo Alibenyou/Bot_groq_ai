@@ -7,7 +7,7 @@ Ce bot permet a l'utilisateur de faire une conversation en ligne de commande.
 
 ## Installation
 ```bash
-git clone <lien de ton dépôt>
+git clone https://github.com/Alibenyou/Bot_groq_ai.git
 cd chatbot-cli
 python -m venv venv
 venv\Scripts\activate
